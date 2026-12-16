@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales Forecasting using Machine Learning</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📈 Sales Forecasting using Machine Learning</h1>
+
+    <p class="subtitle">
+        Predict Financial Profit using Machine Learning
+    </p>
+
+    <form action="/predict" method="post">
+
+        <div class="input-group">
+            <label>Units Sold</label>
+            <input type="number" step="any" name="units_sold" required>
+        </div>
+
+        <div class="input-group">
+            <label>Manufacturing Price</label>
+            <input type="number" step="any" name="manufacturing_price" required>
+        </div>
+
+        <div class="input-group">
+            <label>Sale Price</label>
+            <input type="number" step="any" name="sale_price" required>
+        </div>
+
+        <div class="input-group">
+            <label>Gross Sales</label>
+            <input type="number" step="any" name="gross_sales" required>
+        </div>
+
+        <div class="input-group">
+            <label>Discounts</label>
+            <input type="number" step="any" name="discounts" required>
+        </div>
+
+        <div class="input-group">
+            <label>Sales</label>
+            <input type="number" step="any" name="sales" required>
+        </div>
+
+        <div class="input-group">
+            <label>COGS</label>
+            <input type="number" step="any" name="cogs" required>
+        </div>
+
+        <div class="input-group">
+            <label>Month Number</label>
+            <input type="number" name="month_number" required>
+        </div>
+
+        <div class="input-group">
+            <label>Year</label>
+            <input type="number" name="year" required>
+        </div>
+
+        <button type="submit">
+            🚀 Predict Profit
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

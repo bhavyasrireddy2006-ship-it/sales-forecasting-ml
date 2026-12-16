@@ -1,0 +1,54 @@
+# Financial Profit Forecasting Web App
+
+## Overview
+
+This project is a Machine Learning web application built using Flask and Scikit-Learn. It predicts the profit of a financial transaction based on user inputs such as Units Sold, Manufacturing Price, Sale Price, Gross Sales, Discounts, Sales, COGS, Month Number, and Year.
+
+## Features
+
+* Predicts financial profit using a trained Linear Regression model
+* User-friendly web interface
+* Built with Flask
+* Uses a trained Scikit-Learn model
+* Responsive HTML/CSS frontend
+
+## Project Structure
+
+Sales_Forecasting/
+│
+├── static/
+│   └── style.css
+├── templates/
+│   ├── index.html
+│   └── result.html
+├── app.py
+├── Financial Sample.xlsx
+├── financial_model.pkl
+├── requirements.txt
+└── README.md
+
+## Technologies Used
+
+* Python
+* Flask
+* Scikit-Learn
+* NumPy
+* HTML
+* CSS
+
+## How to Run
+
+1. Install dependencies:
+
+pip install -r requirements.txt
+
+2. Start the Flask application:
+
+python app.py
+
+3. Open the browser and visit:
+
+http://127.0.0.1:5000
+
+## Author
+Gunturu Bhavya Sri
